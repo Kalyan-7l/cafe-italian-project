@@ -1,0 +1,40 @@
+/* src/index.css */
+
+/* 1. Import Fonts ... */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap');
+
+/* 2. Define NEW CSS Variables (Modern Dark Palette) */
+:root {
+  --primary-color: #D4AF37;   /* A brighter, more modern gold */
+  --secondary-color: #1a1a1a; /* A very dark grey background */
+  --card-color: #242424;      /* A slightly lighter grey for cards */
+  --text-dark: #EAEAEA;       /* Light grey text (was dark) */
+  --text-light: #FFFFFF;      /* Pure white text */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Roboto', sans-serif;
+}
+
+/* 3. Basic CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* add this for smooth scrooling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--secondary-color);
+  color: var(--text-dark);
+}
+
+/* 4. Global Helper Classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem; /* 24px padding on left/right */
+}
